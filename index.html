@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Minecraft Cheats</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<div class="scan" aria-hidden="true"></div>
+
+	<main class="container">
+		<header id="header">
+			<h1>Minecraft Cheats</h1>
+			<span class="header-meta" id="status-text">ONLINE</span>
+		</header>
+
+		<section class="panel">
+			<div class="title-row">
+				<h2>Vision AI</h2>
+			</div>
+			<div class="vision-grid" aria-label="Vision AI modules">
+				<article class="vision-card">
+					<div class="vision-card-head">
+						<span class="vision-status">Enabled</span>
+					</div>
+					<h3>Wallhacks</h3>
+					<div class="vision-anim vision-anim-wallhacks" aria-hidden="true">
+						<div class="wallhacks-box"></div>
+					</div>
+				</article>
+				<article class="vision-card">
+					<div class="vision-card-head">
+						<span class="vision-status">Scanning</span>
+					</div>
+					<h3>Infoscan</h3>
+					<div class="vision-anim vision-anim-infoscan" aria-hidden="true">
+						<div class="infoscan-line"></div>
+					</div>
+				</article>
+				<article class="vision-card">
+					<div class="vision-card-head">
+						<span class="vision-status">Assisted</span>
+					</div>
+					<h3>Aim Assist</h3>
+					<div class="vision-anim vision-anim-aim" aria-hidden="true">
+						<div class="aim-crosshair">
+							<span class="crosshair-h"></span>
+							<span class="crosshair-v"></span>
+							<span class="crosshair-dot"></span>
+						</div>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<section class="panel">
+			<div class="title-row">
+				<h2>Auto Builder</h2>
+			</div>
+			<div class="auto-builder-grid">
+				<div class="auto-builder-column">
+					<div class="recoil-item spinbot-subtitle">
+						<span class="label">spinbot</span>
+					</div>
+					<div class="silhouette-wrap">
+						<img
+							class="spinbot-silhouette-image"
+							src="images/player.png"
+							alt="Minecraft artwork"
+						/>
+					</div>
+				</div>
+				<div class="auto-builder-column">
+					<div class="recoil-item spinbot-subtitle">
+						<span class="label" id="box-action-status">macros ready</span>
+					</div>
+					<div class="box-image-wrap" aria-live="polite">
+						<canvas class="box-canvas" id="box-canvas" aria-label="Live center monitor capture"></canvas>
+						<div class="box-overlay" id="box-overlay">
+							<span class="box-placeholder">Image slot</span>
+							<button class="box-capture-btn" id="start-box-capture" type="button">Start capture</button>
+							<span class="box-help" id="box-capture-status">Share your screen when prompted.</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="panel">
+			<div class="title-row">
+				<h2>Aimbot</h2>
+				<div class="recoil-item aimbot-status">
+					<span class="label">status</span>
+					<strong>locked</strong>
+				</div>
+			</div>
+			<div class="aimbot-grid-wrap">
+				<div class="aimbot-anim" aria-hidden="true">
+					<div class="aim-crosshair aimbot-crosshair">
+						<span class="crosshair-h"></span>
+						<span class="crosshair-v"></span>
+						<span class="crosshair-dot"></span>
+					</div>
+				</div>
+			</div>
+		</section>
+
+	</main>
+
+	<script src="app.js"></script>
+</body>
+</html>
